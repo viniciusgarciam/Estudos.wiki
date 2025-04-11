@@ -8,6 +8,6 @@ Esta Wiki organiza os conteúdos práticos desenvolvidos durante minha jornada d
 
 ## 📂 Seções
 
-- [Golang](Golang.md)
-- [GitHub](GitHub.md)
-- [Lógica de Programação](Logica.md)
+- [Golang](Golan)
+- [GitHub](GitHub)
+- [Lógica de Programação](Logica)

@@ -16,4 +16,4 @@ Exercícios desenvolvidos com Portugol Studio e Flowgorithm.
 - [Flowgorithm](http://flowgorithm.org/)
 
 ## 📎 Veja também:
-- [Voltar para o início](Home.md)
+- [Voltar para o início](Home)

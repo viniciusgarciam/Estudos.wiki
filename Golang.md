@@ -11,4 +11,4 @@ Projetos práticos desenvolvidos durante os estudos com a linguagem Go.
 - Concorrência com canais e goroutines
 
 ## 📎 Veja também:
-- [Voltar para o início](Home.md)
+- [Voltar para o início](Home)

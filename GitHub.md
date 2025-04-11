@@ -9,4 +9,4 @@ Exercícios voltados à lógica com Golang, organizados para serem versionados e
 - Operações matemáticas simples
 
 ## 📎 Veja também:
-- [Voltar para o início](Home.md)
+- [Voltar para o início](Home)
